@@ -1,3 +1,18 @@
+PSYCHREPORT V6.1 — RUANG SERAYA
+Paket pengembangan berbasis V5.2. Uji hanya dengan data fiktif.
+
+PERUBAHAN V6.1
+- Format salt brankas kini konsisten disimpan sebagai Base64.
+- Pembukaan brankas tetap kompatibel dengan salt lama berbentuk Uint8Array.
+- Pratinjau laporan menggunakan label Bahasa Indonesia dan menghindari tanggal duplikat.
+- Tampilan dokumen dirapikan untuk cetak/simpan PDF.
+
+PENTING
+- Buat backup .prbackup sebelum menguji pada perangkat yang memiliki data.
+- Jangan gunakan data klien nyata; paket ini belum diaudit keamanan dan belum layak produksi.
+- Uji pembuatan brankas, simpan data, kunci, tutup browser, buka ulang, lalu unlock.
+- Restore backup mengganti isi brankas; lakukan hanya pada lingkungan uji.
+
 PSYCHREPORT V5.2 — RUANG SERAYA
 Paket uji untuk iPhone (Safari/PWA) dan Windows (browser modern).
 
